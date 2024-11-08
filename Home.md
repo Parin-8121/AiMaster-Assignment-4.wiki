@@ -1,5 +1,5 @@
 Welcome to the AiMaster-Assignment-4 wiki!
-Welcome to the AiMaster-Assignment-4 wiki!
+
 ---
 
 # AiMasters Wiki
